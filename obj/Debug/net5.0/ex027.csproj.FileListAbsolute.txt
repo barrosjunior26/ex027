@@ -1,0 +1,15 @@
+C:\Curso C#\ex027\bin\Debug\net5.0\ex027.exe
+C:\Curso C#\ex027\bin\Debug\net5.0\ex027.deps.json
+C:\Curso C#\ex027\bin\Debug\net5.0\ex027.runtimeconfig.json
+C:\Curso C#\ex027\bin\Debug\net5.0\ex027.runtimeconfig.dev.json
+C:\Curso C#\ex027\bin\Debug\net5.0\ex027.dll
+C:\Curso C#\ex027\bin\Debug\net5.0\ex027.pdb
+C:\Curso C#\ex027\obj\Debug\net5.0\ex027.GeneratedMSBuildEditorConfig.editorconfig
+C:\Curso C#\ex027\obj\Debug\net5.0\ex027.AssemblyInfoInputs.cache
+C:\Curso C#\ex027\obj\Debug\net5.0\ex027.AssemblyInfo.cs
+C:\Curso C#\ex027\obj\Debug\net5.0\ex027.csproj.CoreCompileInputs.cache
+C:\Curso C#\ex027\obj\Debug\net5.0\ex027.dll
+C:\Curso C#\ex027\obj\Debug\net5.0\refint\ex027.dll
+C:\Curso C#\ex027\obj\Debug\net5.0\ex027.pdb
+C:\Curso C#\ex027\obj\Debug\net5.0\ex027.genruntimeconfig.cache
+C:\Curso C#\ex027\obj\Debug\net5.0\ref\ex027.dll
