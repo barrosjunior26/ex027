@@ -13,3 +13,4 @@ C:\Curso C#\ex027\obj\Debug\net5.0\refint\ex027.dll
 C:\Curso C#\ex027\obj\Debug\net5.0\ex027.pdb
 C:\Curso C#\ex027\obj\Debug\net5.0\ex027.genruntimeconfig.cache
 C:\Curso C#\ex027\obj\Debug\net5.0\ref\ex027.dll
+C:\Curso C#\ex027\obj\Debug\net5.0\ex027.sourcelink.json
